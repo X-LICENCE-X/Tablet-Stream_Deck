@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DeckTheme" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/deck_bg</item>
+        <item name="android:colorBackground">@color/deck_bg</item>
+        <item name="android:statusBarColor">@color/deck_bg</item>
+        <item name="android:navigationBarColor">@color/deck_bg</item>
+    </style>
+    <color name="deck_bg">#0E0F12</color>
+</resources>

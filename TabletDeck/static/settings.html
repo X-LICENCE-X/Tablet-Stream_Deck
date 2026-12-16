@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablet Deck Settings</title>
+<link rel="icon" href="/icon-192.png">
+<link rel="stylesheet" href="/settings.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand"><img src="/icon-192.png" alt=""><span>Tablet Deck</span></div>
+  <div id="chips"></div>
+  <div class="spacer"></div>
+  <span id="save-state"></span>
+  <button id="discard" class="btn ghost" hidden>Discard changes</button>
+  <button id="save" class="btn primary" disabled title="Ctrl+S">Save to tablet</button>
+</header>
+<div id="layout">
+  <nav id="side">
+    <div class="side-title">Pages</div>
+    <div id="pages"></div>
+    <button id="add-page" class="btn ghost full">+ New page</button>
+    <div class="side-sep"></div>
+    <button class="navbtn" data-view="settings">⚙️ Settings</button>
+    <button class="navbtn" data-view="help">❓ How to use</button>
+  </nav>
+  <main id="center"></main>
+  <aside id="editor"></aside>
+</div>
+<div id="modal" hidden><div id="modal-box"></div></div>
+<div id="toast" hidden></div>
+<script src="/settings.js"></script>
+</body>
+</html>

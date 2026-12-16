@@ -1,0 +1,170 @@
+TABLET DECK - turn an old Android tablet into a Stream Deck for your Windows PC
+==============================================================================
+
+Tablet Deck shows a grid of big buttons on your tablet. Tapping one does something on
+your PC: play/pause music, mute your mic, mute or deafen in Discord, share your screen,
+open apps, type text, press keyboard shortcuts, and more. The tablet connects to the PC
+with a USB cable, so there's no Wi-Fi setup and almost no delay.
+
+
+WHAT YOU NEED
+-------------
+- A Windows 10 or 11 PC
+- An Android tablet or phone (Android 5 or newer; keep "Android System WebView" updated)
+  and a USB cable that carries data
+- Python 3 for Windows (free)
+- Google's "platform-tools" (adb), which lets the PC talk to the tablet (free)
+
+
+ONE-TIME SETUP
+--------------
+1. Install Python and adb.
+   Open PowerShell (Start menu, type "PowerShell") and run these two commands:
+
+       winget install Python.Python.3.13
+       winget install Google.PlatformTools
+
+   (Or get Python from https://www.python.org/downloads/ and tick "Add python.exe to PATH".)
+
+2. Turn on USB debugging on the tablet.
+   a. Open Settings > About tablet (on some tablets: About > Software information).
+   b. Tap "Build number" 7 times. It says "You are now a developer".
+   c. Go back to Settings and open "Developer options".
+   d. Turn on "USB debugging".
+
+3. Plug the tablet into the PC with the USB cable.
+   The tablet asks "Allow USB debugging?". Tick "Always allow from this computer" and tap Allow.
+
+4. On the PC, double-click install.bat in the Tablet Deck folder.
+   It:
+   - adds a "Tablet Deck" shortcut to your Start menu and desktop
+   - makes Tablet Deck start in the background every time you log in
+   - opens the Tablet Deck settings app
+
+5. In the settings app, go to Settings and click "Install app on tablet".
+   The Tablet Deck app opens on the tablet with a starter set of buttons. Done!
+
+   (If the button isn't there, check the status at the top of the settings app. It tells
+   you what's missing, for example "Tap Allow on the tablet".)
+
+
+EVERY DAY
+---------
+Nothing to do. Tablet Deck starts with Windows. Plug the tablet in and the deck opens by
+itself. Unplug it any time.
+
+If the tablet says "Waiting for PC", open "Tablet Deck" from the Start menu. That starts it again.
+
+
+CHANGING YOUR BUTTONS (on the PC)
+---------------------------------
+Open "Tablet Deck" from the Start menu. A window opens with a picture of your tablet.
+
+- Pages are listed on the left. "Home" is the page the tablet opens on.
+- Click a button in the picture to edit it, or click an empty "+" slot to add one.
+- On the right:
+    Look           - the label, an icon (pick an emoji) and a color
+    When pressed   - what the button does (see the list below)
+    Status light   - make the button change color while something is on,
+                     e.g. red while your mic is muted
+- "Test on PC" tries the button right away without saving.
+- Drag a button onto another slot to move it (they swap places).
+- "Copy" and "Paste" duplicate a button onto another slot.
+- Click "Save to tablet" (or press Ctrl+S). The tablet updates within a few seconds.
+  Nothing changes on the tablet until you save. "Discard changes" throws your edits away.
+
+Ready-made buttons: pick one from "Start from a ready-made button..." at the top of the
+editor (media, mic mute, volume, Discord, screenshot, lock PC, and more).
+
+
+WHAT A BUTTON CAN DO
+--------------------
+Open a page (folder) - Go to another page of buttons, e.g. a "Discord" folder.
+Go back              - Return to the page you came from.
+Media                - Play/pause, next, previous. Works with Spotify, YouTube, etc.
+                       Choose "Spotify only" so a video in your browser isn't paused by mistake.
+Volume, mute, mic    - Volume up/down (in steps you choose), set volume, mute the PC,
+                       mute your microphone in every app at once.
+Discord              - Mute, deafen, or share your screen (press again to stop sharing).
+                       Presses Discord's own buttons, so it works while a game is focused.
+                       Discord must be open; screenshare needs you to be in a voice channel.
+Open an app          - Click "Pick an installed app..." and choose from your Start menu apps,
+                       or browse for any program, file, shortcut or folder.
+Open a website       - Any web address, or app links like steam:// or spotify:
+Keyboard shortcut    - Click "Record" and press the keys (e.g. Ctrl+Shift+M), or type them.
+                       Windows-key shortcuts (like win+d) must be typed, because Windows
+                       catches them before the app sees them.
+Type text            - Types text into whatever window is focused (your email, a chat line...).
+Dark / light mode    - Switch Windows between dark and light.
+PowerShell command   - For advanced users: run any PowerShell command.
+Several actions      - Do several of the above in a row, with an optional wait between steps.
+
+
+SPECIAL PAGES
+-------------
+When you click "+ New page" you can also make:
+- Audio devices: lists your speakers, headphones and microphones. Tap one on the tablet to
+  make it the default. You can hide devices you never use (e.g. "Steam Streaming").
+- Spotify lyrics: shows the words of the song playing in Spotify, highlighted line by line,
+  with Previous / Play-Pause / Next buttons. Lyrics come from lrclib.net (only the song's
+  title, artist, album and length are sent).
+
+
+ON THE TABLET
+-------------
+- Tap a button to use it. A green flash means it worked; red means it didn't (a message
+  says why, e.g. "Join a voice channel first").
+- Hold Play/Pause, Previous or Next to choose between "All apps" and "Spotify only".
+- Tap the pencil (top right) to edit buttons on the tablet itself.
+
+
+SETTINGS (in the settings app)
+------------------------------
+- Connection status and "Install app on tablet" (use it again after updating Tablet Deck).
+- Start with Windows on/off.
+- Which app the media buttons control.
+- Default grid size (columns x rows) for pages; each page can also set its own.
+- Undo: every save keeps the previous layout (the last 30). Click "Restore" to go back.
+- Export / Import: save your layout to a file or load one someone shared.
+  Only import layouts from people you trust: a button can run programs or type text.
+
+
+TROUBLESHOOTING
+---------------
+Tablet says "Waiting for PC"
+  - Open "Tablet Deck" from the Start menu; it starts the deck if it wasn't running.
+  - Try another USB cable or port. Some cables only charge.
+  - Check the status at the top of the settings app.
+
+Settings app says "adb missing"
+  - Run: winget install Google.PlatformTools   then open Tablet Deck again.
+
+Settings app says "Tap Allow on the tablet"
+  - Look at the tablet screen for the "Allow USB debugging?" prompt. If you missed it,
+    unplug and plug the cable back in.
+
+A Discord button shows an error
+  - Make sure the Discord desktop app is running. If it's only in the system tray, open its
+    window once and try again.
+  - A big Discord update can change its buttons; if that happens, the deck shows an error
+    instead of pressing the wrong thing.
+
+Something else is wrong
+  - Look at deck.log in the Tablet Deck folder; it lists every button press and error.
+
+
+STOPPING OR REMOVING IT
+-----------------------
+- Stop it for now:            double-click stop.bat
+- Stop it starting with Windows: settings app > Settings > turn off "Start with Windows"
+- Remove it completely:       open PowerShell in the Tablet Deck folder and run
+                                  .\install.bat -Uninstall
+                              then delete the folder, and uninstall the Tablet Deck app
+                              from the tablet like any other app.
+
+
+PRIVACY
+-------
+Everything runs on your own PC. The deck only listens on your PC itself (localhost) and the
+tablet reaches it through the USB cable. Nothing is sent to the internet except the
+song details for the lyrics page.

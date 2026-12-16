@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0e0f12">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<title>Tablet Deck</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header id="bar">
+  <button id="back" class="bar-btn" hidden aria-label="Back">‹</button>
+  <span id="title">Tablet Deck</span>
+  <span id="edit-tools" hidden>
+    <select id="page-pick" aria-label="Page to edit"></select>
+    <button id="page-settings" class="bar-btn text">Page settings</button>
+    <button id="add-page" class="bar-btn text">+ Page</button>
+    <button id="edit-done" class="bar-btn text primary">Done</button>
+  </span>
+  <button id="edit" class="bar-btn" aria-label="Edit buttons">✎</button>
+  <span id="status" class="dot" title="Connection"></span>
+</header>
+<main id="grid"></main>
+<section id="lyrics" hidden><div id="lyrics-head"><b id="ly-title"></b><span id="ly-artist"></span></div><div id="ly-lines"></div><div id="ly-controls"><button class="ly-btn" data-cmd="previous">⏮</button><button class="ly-btn big" data-cmd="play_pause" id="ly-play">▶</button><button class="ly-btn" data-cmd="next">⏭</button></div></section>
+<div id="sheet" hidden><div id="sheet-body"></div></div>
+<div id="offline" hidden>
+  <div class="offline-dot"></div>
+  <p class="offline-title">Waiting for PC…</p>
+  <p class="offline-hint">Plug in the cable. If it doesn't connect, open <b>Tablet Deck</b> from the Start menu on your PC.</p>
+</div>
+<div id="toast" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

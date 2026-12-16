@@ -1,0 +1,479 @@
+{
+  "cols": 5,
+  "rows": 3,
+  "pages": [
+    {
+      "id": "main",
+      "name": "Main",
+      "buttons": [
+        {
+          "label": "Discord",
+          "icon": "💬",
+          "color": "#3b2a6b",
+          "action": {
+            "type": "page",
+            "page": "discord"
+          }
+        },
+        {
+          "label": "Previous",
+          "icon": "⏮",
+          "color": "#1e3a5f",
+          "action": {
+            "type": "media",
+            "command": "previous"
+          }
+        },
+        {
+          "label": "Play / Pause",
+          "icon": "⏯",
+          "color": "#1e3a5f",
+          "action": {
+            "type": "media",
+            "command": "play_pause"
+          },
+          "display": "media"
+        },
+        {
+          "label": "Next",
+          "icon": "⏭",
+          "color": "#1e3a5f",
+          "action": {
+            "type": "media",
+            "command": "next"
+          }
+        },
+        {
+          "label": "Type",
+          "icon": "⌨️",
+          "color": "#0f4c5c",
+          "action": {
+            "type": "page",
+            "page": "type"
+          }
+        },
+        {
+          "label": "Open apps",
+          "icon": "🚀",
+          "color": "#3d3520",
+          "action": {
+            "type": "page",
+            "page": "apps"
+          }
+        },
+        {
+          "label": "Vol −",
+          "icon": "🔉",
+          "color": "#2a2f3a",
+          "action": {
+            "type": "audio",
+            "command": "volume_down",
+            "step": 5
+          },
+          "display": "volume"
+        },
+        {
+          "label": "Vol +",
+          "icon": "🔊",
+          "color": "#2a2f3a",
+          "action": {
+            "type": "audio",
+            "command": "volume_up",
+            "step": 5
+          },
+          "display": "volume"
+        },
+        {
+          "label": "Mute PC",
+          "icon": "🔊",
+          "on_label": "PC muted",
+          "on_icon": "🔇",
+          "color": "#2a2f3a",
+          "action": {
+            "type": "audio",
+            "command": "toggle_mute"
+          },
+          "state": "pc_muted"
+        },
+        {
+          "label": "Mic",
+          "icon": "🎙",
+          "on_label": "Mic muted",
+          "on_icon": "🔇",
+          "color": "#3b2a6b",
+          "action": {
+            "type": "audio",
+            "command": "toggle_mic_mute"
+          },
+          "state": "mic_muted"
+        },
+        {
+          "label": "Screenshot",
+          "icon": "✂️",
+          "color": "#2a2f3a",
+          "action": {
+            "type": "hotkey",
+            "keys": "win+shift+s"
+          }
+        },
+        {
+          "label": "Task Manager",
+          "icon": "📊",
+          "color": "#2a2f3a",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+shift+esc"
+          }
+        },
+        {
+          "label": "Lyrics",
+          "icon": "🎤",
+          "color": "#1a3d2b",
+          "action": {
+            "type": "page",
+            "page": "lyrics"
+          }
+        },
+        {
+          "label": "Editing",
+          "icon": "✏️",
+          "color": "#14432a",
+          "action": {
+            "type": "page",
+            "page": "edit"
+          }
+        },
+        {
+          "label": "Audio devices",
+          "icon": "🎧",
+          "color": "#0f4c5c",
+          "action": {
+            "type": "page",
+            "page": "audio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "buttons": [
+        {
+          "label": "Screenshare",
+          "icon": "🖥",
+          "color": "#3b2a6b",
+          "action": {
+            "type": "discord",
+            "command": "screenshare",
+            "screen": "Screen 1"
+          },
+          "state": "discord_streaming",
+          "on_label": "Stop sharing",
+          "on_color": "#b91c1c"
+        },
+        {
+          "label": "Mute",
+          "icon": "🎙",
+          "color": "#3b2a6b",
+          "action": {
+            "type": "discord",
+            "command": "mute"
+          },
+          "state": "discord_muted",
+          "on_label": "Muted",
+          "on_color": "#b91c1c"
+        },
+        {
+          "label": "Deafen",
+          "icon": "🎧",
+          "color": "#3b2a6b",
+          "action": {
+            "type": "discord",
+            "command": "deafen"
+          },
+          "state": "discord_deafened",
+          "on_label": "Deafened",
+          "on_color": "#b91c1c"
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+          "label": "Back",
+          "icon": "↩",
+          "color": "#14432a",
+          "action": {
+            "type": "back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "name": "Type",
+      "buttons": [
+        {
+          "label": "Email",
+          "icon": "📧",
+          "color": "#0f4c5c",
+          "action": {
+            "type": "text",
+            "text": "you@example.com"
+          }
+        },
+        {
+          "label": "GG",
+          "icon": "👋",
+          "color": "#0f4c5c",
+          "action": {
+            "type": "text",
+            "text": "gg wp!\n"
+          }
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+          "label": "Back",
+          "icon": "↩",
+          "color": "#14432a",
+          "action": {
+            "type": "back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "name": "Open apps",
+      "buttons": [
+        {
+          "label": "Discord",
+          "icon": "💬",
+          "color": "#3b2a6b",
+          "action": {
+            "type": "launch",
+            "target": "%LOCALAPPDATA%\\Discord\\Update.exe",
+            "args": [
+              "--processStart",
+              "Discord.exe"
+            ]
+          }
+        },
+        {
+          "label": "Steam",
+          "icon": "🎮",
+          "color": "#1e3a5f",
+          "action": {
+            "type": "launch",
+            "target": "C:\\Program Files (x86)\\Steam\\steam.exe"
+          }
+        },
+        {
+          "label": "Spotify",
+          "icon": "🎵",
+          "color": "#14432a",
+          "action": {
+            "type": "launch",
+            "target": "%APPDATA%\\Spotify\\Spotify.exe"
+          }
+        },
+        {
+          "label": "Claude",
+          "icon": "✳️",
+          "color": "#7c2d12",
+          "action": {
+            "type": "launch",
+            "target": "shell:AppsFolder\\Claude_pzs8sxrjxfjjc!Claude"
+          }
+        },
+        {
+          "label": "Files",
+          "icon": "📁",
+          "color": "#374151",
+          "action": {
+            "type": "launch",
+            "target": "explorer.exe"
+          }
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+          "label": "Back",
+          "icon": "↩",
+          "color": "#14432a",
+          "action": {
+            "type": "back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "Audio devices",
+      "dynamic": "audio_devices",
+      "buttons": []
+    },
+    {
+      "id": "lyrics",
+      "name": "Lyrics",
+      "dynamic": "lyrics",
+      "buttons": []
+    },
+    {
+      "id": "edit",
+      "name": "Editing",
+      "buttons": [
+        {
+          "label": "Undo",
+          "icon": "↶",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+z"
+          }
+        },
+        {
+          "label": "Redo",
+          "icon": "↷",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+y"
+          }
+        },
+        {
+          "label": "Copy",
+          "icon": "📋",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+c"
+          }
+        },
+        {
+          "label": "Paste",
+          "icon": "📥",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+v"
+          }
+        },
+        {
+          "label": "Save",
+          "icon": "💾",
+          "color": "#14432a",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+s"
+          }
+        },
+        {
+          "label": "Select All",
+          "icon": "⬚",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+a"
+          }
+        },
+        {
+          "label": "Find",
+          "icon": "🔍",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+f"
+          }
+        },
+        {
+          "label": "New Tab",
+          "icon": "➕",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+t"
+          }
+        },
+        {
+          "label": "Close Tab",
+          "icon": "✖",
+          "action": {
+            "type": "hotkey",
+            "keys": "ctrl+w"
+          }
+        },
+        {
+          "label": "Switch App",
+          "icon": "🔀",
+          "action": {
+            "type": "hotkey",
+            "keys": "alt+tab"
+          }
+        },
+        {
+          "label": "Clipboard History",
+          "icon": "🗂",
+          "action": {
+            "type": "hotkey",
+            "keys": "win+v"
+          }
+        },
+        {
+          "label": "Emoji Panel",
+          "icon": "😀",
+          "action": {
+            "type": "hotkey",
+            "keys": "win+."
+          }
+        },
+        {
+          "label": "Dark mode",
+          "icon": "🌓",
+          "color": "#2a2f3a",
+          "action": {
+            "type": "theme",
+            "command": "toggle"
+          },
+          "state": "dark_mode"
+        },
+        {
+          "label": "Lock PC",
+          "icon": "🔒",
+          "color": "#2a2f3a",
+          "action": {
+            "type": "powershell",
+            "command": "rundll32.exe user32.dll,LockWorkStation"
+          }
+        },
+        {
+          "label": "Back",
+          "icon": "↩",
+          "color": "#14432a",
+          "action": {
+            "type": "back"
+          }
+        }
+      ]
+    }
+  ],
+  "media_target": "all"
+}
